@@ -1,0 +1,24 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Local dirs
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive vars
+*.tfvars
+*.tfvars.json
+!terraform.tfvars
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
